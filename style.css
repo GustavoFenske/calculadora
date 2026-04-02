@@ -1,5 +1,39 @@
-.fundo{
-    background-color: aqua;
-    display: inline-flex;
-    align-content: center;
+header{
+  text-align: center;
+  background-color: #880f0fce;
+  border: 10px solid #410f0fc0;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 10px;
+}
+.n1{
+    text-align: center;
+    padding: 30px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.n2{
+    text-align: center;
+    padding: 30px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.result{
+    text-align: center;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+footer{
+    text-align: center;
+  background-color: #880f0fce;
+  border: 10px solid #410f0fc0;
+  border-radius: 10px;
+  color: aliceblue;
+  padding: 5px;
+}
+.quadradin{
+    background-color: rgba(255, 30, 0, 0.178);
+    border-radius: 10px;
+    padding: 20px;
 }

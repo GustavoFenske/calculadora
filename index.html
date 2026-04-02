@@ -6,44 +6,34 @@
     <title>Calculadora</title>
 </head>
 <body>
+    <header>
+    <h1>CALCULADORA</h1>
+    </header>
 
-    <div class="fundo">
-         <h1>CALCULADORA</h1>
-    </div>
-
-    <div>
-    <label>Digite o seu numero 1</label>
+    <div class="quadradin">
+    <div class="n1">
+    <label>Digite o seu numero 1:  </label>
     <input type="numero" id="numero1">
     </div>
-    <div>
-    <label>Digite o seu numero 2</label>
+
+    <div class="n2">
+    <label>Digite o seu numero 2: </label>
     <input type="numero" id="numero2">
     </div>
 
-    <div>
+    <div class="result">
         <p id="resultadofinal">Seu resultado é :</p>
+        <button onclick="soma()"> soma</button>
+        <button onclick="subtrair()"> subtrair</button>
+        <button onclick="dividir()"> dividir</button>
+        <button onclick="multiplicar()"> multiplicar</button>
     </div>
-
-    <button onclick="soma()"> soma</button>
-    <button onclick="subtrair()"> subtrair</button>
-    <button onclick="dividir()"> dividir</button>
-    <button onclick="multiplicar()"> multiplicar</button>
-
-
-    
-
-
-
-    
-
-
-
-
-
-
+    </div>
 
 
     <script src="script.js"></script>
-    
+    <footer>
+    <h5>todos os direitos reservados a Arthur Roeder e Gustavo Fenske</h5>
+    </footer>
 </body>
 </html>
